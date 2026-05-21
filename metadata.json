@@ -1,0 +1,6 @@
+{
+  "name": "大五人格60题专业测评",
+  "description": "基于国际人格池大五人格60题标准量表 (IPIP-NEO-60) 作出的专业性格心理测评系统，支持自动计分并生成多维度雷达图及分析报告。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
